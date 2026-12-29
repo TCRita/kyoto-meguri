@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>京都めぐり図</title>
+<meta name="description" content="京都市11区を見てまわる、ドット絵と地図のサイト。寺社、店、道、歴史、同じ場所の千二百年、塔のてっぺんと同じ高さの町など。">
+<meta property="og:title" content="京都めぐり図">
+<meta property="og:description" content="京都市11区を見てまわる、ドット絵と地図のサイト。寺社、店、道、歴史、同じ場所の千二百年、塔のてっぺんと同じ高さの町など。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://tcrita.github.io/kyoto-meguri/">
+<meta property="og:image" content="https://tcrita.github.io/kyoto-meguri/thumb.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://tcrita.github.io/kyoto-meguri/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css?v=e6425ed2">
+</head>
+<body>
+<aside id="panel" aria-label="案内">
+  <header id="top">
+    <h1><button id="home" type="button">京都めぐり図</button></h1>
+    <div id="find">
+      <label for="q" class="vh">場所、店、通り、機能をさがす</label>
+      <input id="q" type="search" placeholder="場所、店、通り、機能をさがす" autocomplete="off" spellcheck="false">
+      <ul id="hits" hidden></ul>
+    </div>
+    <nav id="tabs" aria-label="見かた"><button type="button" data-t="aruku">歩く</button><button type="button" data-t="taberu">食べる</button><button type="button" data-t="noru">乗る</button><button type="button" data-t="nokosu">歴史</button><button type="button" data-t="asobu">遊ぶ</button><button type="button" data-t="atsumeru">自分</button></nav>
+  </header>
+  <main id="body" tabindex="-1"><p class="pad">地図を広げています。</p></main>
+</aside>
+<section id="stage" aria-label="地図">
+  <canvas id="map" tabindex="0" role="application" aria-label="京都市の地図。矢印キーで動かし、プラスとマイナスで拡大と縮小"></canvas>
+  <svg id="kumo" aria-hidden="true" preserveAspectRatio="none"></svg>
+  <div id="cats" role="group" aria-label="地図に出すもの"></div>
+  <div id="pick" role="group" aria-label="見たいものを選ぶ" hidden></div>
+  <button type="button" id="ie">ホーム</button>
+  <button type="button" id="ifb">もしもの京都へ</button>
+  <div id="zoom"><button type="button" id="zin" aria-label="拡大">＋</button><button type="button" id="zout" aria-label="縮小">−</button><button type="button" id="zall">全体</button></div>
+  <button type="button" id="grow" aria-expanded="false">地図を広げる</button>
+  <button type="button" id="oki" aria-pressed="false">左を広げる</button>
+  <p id="toast" role="status" hidden></p>
+  <p id="src">地図データ © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>、区境界は国土数値情報（国土交通省）を加工</p>
+</section>
+<script src="data.js?v=d3553cda"></script>
+<script src="ken.js?v=5b058cb5"></script>
+<script src="suji.js?v=41da0ff8"></script>
+<script src="tabe.js?v=3b456a5e"></script>
+<script src="muka.js?v=ed943c50"></script>
+<script src="matsu.js?v=2c76f8c3"></script>
+<script src="koyo.js?v=355b97cc"></script>
+<script src="shin.js?v=8bd9fb09"></script>
+<script src="ishi.js?v=90d5fe1f"></script>
+<script src="mai.js?v=9cb18166"></script>
+<script src="bun.js?v=d3bf8d95"></script>
+<script src="mono.js?v=3bb5e395"></script>
+<script src="nani.js?v=f6e2a504"></script>
+<script src="eto.js?v=c237fc0e"></script>
+<script src="ookisa.js?v=d96a5423"></script>
+<script src="tetsu.js?v=8ffb77ae"></script>
+<script src="kotoba.js?v=eb9f955e"></script>
+<script src="mati.js?v=c81be556"></script>
+<script src="yomi.js?v=6b480078"></script>
+<script src="kare.js?v=136fc50e"></script>
+<script src="cafe.js?v=81282316"></script>
+<script src="asobi.js?v=750a5c63"></script>
+<script src="ryori.js?v=65d9f1a1"></script>
+<script src="shisetsu.js?v=b7a1b03c"></script>
+<script src="nori.js?v=679617d1"></script>
+<script src="muse.js?v=cc067d77"></script>
+<script src="mina.js?v=59fec74f"></script>
+<script src="niwa.js?v=d688a37f"></script>
+<script src="yoru.js?v=f4c26fbd"></script>
+<script src="kindai.js?v=b0128295"></script>
+<script src="app.js?v=fe8278d0"></script>
+</body>
+</html>
